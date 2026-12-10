@@ -9,6 +9,9 @@ workflows:
     '.github/workflows/codeql.yml':
         - 'actions/checkout@v5.1.0'
         - 'github/codeql-action@v4.39.5'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v5.1.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v5.1.0':
         ref: 'v5.1.0'
@@ -33,6 +36,11 @@ dependencies:
         commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'tj-actions/changed-files@2f7c5bfce28377bc069a65ba478de0a74aa0ca32':
         ref: 'v46.0.1'
         commit: 'sha1-2f7c5bfce28377bc069a65ba478de0a74aa0ca32'
